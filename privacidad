@@ -1,0 +1,22 @@
+Política de Privacidad – BANK 2.0 Wallet
+
+Esta aplicación respeta y protege la privacidad de los usuarios.
+
+Datos recogidos
+La app genera direcciones y claves privadas en el dispositivo del usuario. Estas claves se guardan solo de forma local y no se envían a servidores externos.
+Se usa Firebase para autenticación y almacenamiento de balances, y Moralis/Polygonscan para mostrar transacciones.
+
+Uso de datos
+Los datos se usan únicamente para:
+
+Mostrar balances de criptomonedas y tokens.
+
+Permitir envíos y recepción de transacciones.
+
+Participar en juegos y staking con B20.
+
+Compartición de datos
+La app no comparte datos personales con terceros salvo los necesarios para el funcionamiento en la blockchain (transacciones públicas en la red).
+
+Seguridad
+Las claves privadas nunca salen del dispositivo. El usuario es responsable de mantenerlas seguras.
